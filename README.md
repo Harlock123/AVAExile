@@ -65,12 +65,22 @@ needed.
 | Linux | `AVAExile-linux-x64.tar.gz`, `AVAExile-linux-arm64.tar.gz`, `AVAExile-linux-arm.tar.gz` |
 
 ```bash
-tar -xzf AVAExile-linux-x64.tar.gz     # or linux-arm64, linux-arm, osx-arm64, osx-x64
+tar -xzf AVAExile-linux-x64.tar.gz     # or linux-arm64, linux-arm
 ./AVAExile
 ```
 
-On Windows, unzip and run `AVAExile.exe`. On macOS, if Gatekeeper refuses to open it, run
-`xattr -d com.apple.quarantine AVAExile` once. Run with `--no-audio` for silence.
+- **Windows**: unzip and run `AVAExile.exe`.
+- **macOS**: untar and open `AVAExile.app`. It isn't signed with an Apple developer ID, so the first time macOS
+  won't open it: choose **Done**, then open **System Settings › Privacy & Security**, scroll down to the note about
+  AVAExile and click **Open Anyway**. If macOS says instead that the app "is damaged and can't be opened", clear the
+  download mark once in Terminal, in the folder the app is in, then open it:
+  ```bash
+  xattr -dr com.apple.quarantine AVAExile.app
+  ```
+- **Linux**: untar and run `./AVAExile`. To put it in the app launcher with its icon, run
+  `./AVAExile install-desktop` once (`uninstall-desktop` takes it out; after moving the game, install again).
+
+Run with `--no-audio` for silence; `AVAExile --version` prints the version and exits.
 
 **Sound** comes through OpenAL Soft, built in for every platform. In a virtual machine the game
 detects it and uses a larger audio buffer, so the sound doesn't break up.

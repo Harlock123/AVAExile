@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- AVAExile's icon: a cut-away cave, a shaft dropping from the surface into a chamber with a pool, a glowing
+       power pod on a ledge, and a jetpack's flame climbing the shaft, in our own colours. The source of
+       AppIcon.ico, AppIcon.png and AppIcon.icns: run make-icons.sh after changing it. AppIcon-small.svg is the
+       same picture with fewer, heavier shapes, for 24 px and under. -->
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1a1440"/>
+      <stop offset="1" stop-color="#0a0818"/>
+    </linearGradient>
+    <linearGradient id="rock" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8a5a3c"/>
+      <stop offset="1" stop-color="#4a2e22"/>
+    </linearGradient>
+    <radialGradient id="pod" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.4" stop-color="#7affe8"/>
+      <stop offset="1" stop-color="#14c8b0" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="flame" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff6c0"/>
+      <stop offset="0.5" stop-color="#ffb030"/>
+      <stop offset="1" stop-color="#ff4a10" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="tile"><rect x="8" y="8" width="240" height="240" rx="52"/></clipPath>
+  </defs>
+  <g clip-path="url(#tile)">
+    <rect x="8" y="8" width="240" height="240" fill="url(#sky)"/>
+    <!-- the rock, with the shaft and the chamber carved out of it -->
+    <path fill="url(#rock)" fill-rule="evenodd" d="M0 70 L60 62 L100 72 L150 64 L200 70 L256 60 L256 256 L0 256 Z
+      M112 72 L146 70 L150 112 L198 120 L222 150 L218 206 L176 222 L92 222 L42 204 L36 160 L62 132 L108 120 Z"/>
+    <!-- the pool on the chamber floor -->
+    <path d="M60 196 L200 196 L196 212 L176 222 L92 222 L58 210 Z" fill="#2a7aff"/>
+    <path d="M70 196 L190 196" stroke="#9ad0ff" stroke-width="4"/>
+    <!-- a ledge with the power pod -->
+    <path d="M168 168 L222 162 L222 178 L170 180 Z" fill="#6a4430"/>
+    <circle cx="196" cy="152" r="22" fill="url(#pod)"/>
+    <circle cx="196" cy="152" r="9" fill="#e8fffa" stroke="#14c8b0" stroke-width="3"/>
+    <!-- the jet flame climbing the shaft, and the pack it comes from -->
+    <path d="M118 120 L138 120 L134 176 L128 196 L122 176 Z" fill="url(#flame)"/>
+    <rect x="114" y="92" width="28" height="30" rx="8" fill="#e8ecf8" stroke="#0a0818" stroke-width="3"/>
+    <rect x="120" y="98" width="16" height="8" rx="3" fill="#ff5a3c"/>
+    <!-- surface stars -->
+    <g fill="#d8d8ff" fill-opacity="0.8">
+      <circle cx="40" cy="36" r="1.8"/><circle cx="96" cy="28" r="1.4"/><circle cx="178" cy="38" r="1.8"/><circle cx="220" cy="30" r="1.3"/>
+    </g>
+  </g>
+  <rect x="8.5" y="8.5" width="239" height="239" rx="51.5" fill="none" stroke="#a07050" stroke-opacity="0.6" stroke-width="5"/>
+</svg>
